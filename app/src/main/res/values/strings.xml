@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Bliss Stays</string>
+    <string name="tagline">Find Your Perfect Stay</string>
+    <string name="greeting_welcome">Hello, Welcome Back!</string>
+    <string name="search_placeholder">Where do you want to go?</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_profile">Profile</string>
+</resources>
